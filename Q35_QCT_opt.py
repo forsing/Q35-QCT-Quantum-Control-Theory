@@ -102,7 +102,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4602_k32.csv")
+CSV_PATH = Path("/data/loto7hh_4602_k32.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -386,7 +386,7 @@ REZULTAT Q35 (NEXT kombinacija)
 Suma:  140   (S̄=140.51)
 #odd:  4
 Gaps:  [5, 3, 5, 8, 10, 3]
-Predikcija NEXT: [4, 9, 12, 17, 25, 35, 38]
+Predikcija NEXT: [4, 9, x, y, z, 35, 38]
 """
 
 
